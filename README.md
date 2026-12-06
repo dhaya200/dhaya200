@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-Hello, I'm Dhayaanandan — friends call me Dhaya. I'm a final-year **B.Tech Mechatronics** student at **VIT Chennai**, working across **power electronics, embedded systems, and robotics**, with a focus on **power electronics for EV charging**. I've simulated isolated bidirectional converters, prototyped a **7.4 kW AC EV charger**, and co-developed a **published patent application** for a motorcycle safe-cornering system. I'm seeking **MS / direct-PhD** opportunities in power electronics, semiconductor devices, and robotics — taking hardware from converter topology and simulation through PCB, firmware, and a working prototype.
+Hello, I'm Dhayaanandan — friends call me Dhaya. I'm a final-year **B.Tech Mechatronics** student at **VIT Chennai**, working across **power electronics, embedded systems, and robotics**, with a focus on **power electronics for EV charging**. I've simulated isolated bidirectional converters, prototyped an **AC EV charger**, and co-developed a **published patent application** for a motorcycle safe-cornering system. I'm seeking **MS / direct-PhD** opportunities in power electronics, semiconductor devices, and robotics — taking hardware from converter topology and simulation through PCB, firmware, and a working prototype.
 
 <div align="center">
   <a href="https://dhaya200.github.io/#news">Latest News!</a>  |  <a href="https://dhaya200.github.io/#experience">Experience</a>  |  <a href="https://dhaya200.github.io/#projects">Projects</a>
