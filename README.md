@@ -30,9 +30,9 @@ Hello, I'm Dhayaanandan — friends call me Dhaya. I'm a final-year **B.Tech Mec
 ##### Wanna discuss something? Feel free to ping me!
 
 [<img align="left" alt="dhaya200.github.io" width="22px" src="https://raw.githubusercontent.com/iconic/open-iconic/master/svg/globe.svg" />][website]
-[<img align="left" alt="dhayaanandan-saravanane | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+[<img align="left" alt="dhaya200 | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
 [<img align="left" alt="Email" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg" />][email]
 
 [website]: https://dhaya200.github.io/
-[linkedin]: https://www.linkedin.com/in/dhayaanandan-saravanane-64b526289
-[email]: mailto:dhayaanandansaravanane@gmail.com
+[linkedin]: https://www.linkedin.com/in/dhaya200
+[email]: mailto:sdhaya200@gmail.com
